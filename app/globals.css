@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-dark: #0f0a14;
+  --color-bg-panel: #1a1423;
+  --color-purple-main: #6d28d9;
+}
+
+body {
+  background-color: var(--color-bg-dark);
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+.panel {
+  background-color: var(--color-bg-panel);
+  border: 1px solid #332050;
+  border-radius: 12px;
+}
